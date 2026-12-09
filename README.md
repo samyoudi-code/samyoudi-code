@@ -3,17 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Samy%20OUDIHAT&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Data%20Engineering%20%7C%20D%C3%A9veloppement%20IA&descAlignY=60&descSize=18" width="100%" />
 </div>
 
-<!-- BADGES DE CONTACT -->
-<div align="center">
-  <a href="https://www.linkedin.com/in/samy-oudihat">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sam.oudi2906@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Localisation-Rouen%20%2F%20Paris-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localisation" />
-</div>
-
 <br/>
 
 ## 👨‍💻 À propos de moi
